@@ -46,5 +46,5 @@ Since graduating in 2006, I have designed, developed, and deployed custom commer
 
 ### Connect With Me
 * **Portfolio:** [mazen-alyousef-portfolio.vercel.app](https://mazen-alyousef-portfolio.vercel.app)
-* **Email:** [mazin_alyousef@yahoo.com](mailto:mazin_alyousef@yahoo.com)
+* **Email:** [mazin.alyousef@gmail.com](mailto:mazin.alyousef@gmail.com)
 * **Open to:** Remote roles or relocation for mid-level **.NET / C# / Full-Stack** developer opportunities
